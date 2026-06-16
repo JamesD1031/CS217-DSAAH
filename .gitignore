@@ -1,0 +1,36 @@
+.DS_Store
+Thumbs.db
+
+# IDE / editor state
+.idea/
+.vscode/
+*.iml
+
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Temporary generated notes / extraction output
+.tmp/
+tmp/
+
+# Build outputs
+out/
+build/
+dist/
+bin/
+cmake-build-*/
+*.class
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Logs
+*.log
